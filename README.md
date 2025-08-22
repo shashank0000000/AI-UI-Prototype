@@ -25,7 +25,7 @@ Frontend-only AI UI prototype built with **Next.js**, **TypeScript (strict mode)
 ## 2. Design
 
 ### Mockup
-[View Figma Mockup](https://www.figma.com/file/YourMockupLink)
+[View Figma Mockup](https://www.figma.com/design/DfdpjYNKaYEYavCFUWfTLN/AI-UI-Prototype?node-id=0-1&t=tXNqU6xs4ywP3bhZ-1)
 
 ### Tailwind Mapping
 - **Spacing:** `p-2`, `p-4`, `space-y-3`  
